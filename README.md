@@ -111,7 +111,7 @@ Before compiling `esp32/ESP32_Gateway.ino`:
 - `Adafruit_MLX90614`
 - `DHT sensor library` by Adafruit
 
----
+----
 
 ## API Endpoints
 
